@@ -2,7 +2,9 @@
   "name": "dev",
   "source": {
     "kind": "branches",
-    "mappings": {}
+    "mappings": {
+      "demo-app": "main"
+    }
   },
   "approval": {
     "required": false

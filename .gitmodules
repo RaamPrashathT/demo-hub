@@ -1,0 +1,3 @@
+[submodule "apps/demo-app"]
+	path = apps/demo-app
+	url = https://github.com/RaamPrashathT/demo-app.git

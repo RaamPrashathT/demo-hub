@@ -1,3 +1,20 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "name": "demo-app",
+      "repository": "RaamPrashathT/demo-app",
+      "dockerfile": "Dockerfile",
+      "packageManager": "npm",
+      "chart": {
+        "kind": "default"
+      },
+      "address": {
+        "style": "subdomain"
+      },
+      "imageKeys": {
+        "repository": "image.repository",
+        "tag": "image.tag"
+      }
+    }
+  ]
 }
