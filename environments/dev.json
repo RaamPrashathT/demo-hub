@@ -15,5 +15,9 @@
     "type": "kubeconfig",
     "secretName": "KUBECONFIG_DEV"
   },
-  "releases": {}
+  "releases": {
+    "demo-app": {
+      "commit": "9f7e633d9aa5647fe6ed15161bce07c7062f9b11"
+    }
+  }
 }
